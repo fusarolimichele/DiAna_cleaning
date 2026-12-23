@@ -1,4 +1,4 @@
-This repository is archived. The cleaning now lives in PVverse/DiAna, in data-raw/cleaning."
+This repository is archived. The cleaning now lives in [PVverse/DiAna](https://github.com/PVverse/DiAna), in data-raw/cleaning."
 
 # DiAna
 Repository for FAERS cleaning and analysis
